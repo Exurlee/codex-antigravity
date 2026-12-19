@@ -1,0 +1,13 @@
+{
+  "name": "antigravity-codex-local",
+  "version": "1.0.3",
+  "description": "AGY discussion plugin and offline acceptance tests for Codex",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test-reporter=spec scripts/check-local.mjs"
+  }
+}

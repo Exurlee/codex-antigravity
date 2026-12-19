@@ -1,0 +1,13 @@
+*.exe
+*.pdb
+*.zip
+*.log
+*.tmp
+node_modules/
+.env*
+.codex/
+.agy/
+data/
+logs/
+.DS_Store
+Thumbs.db
