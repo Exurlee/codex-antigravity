@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "antigravity",
+  "version": "1.0.3",
+  "description": "在 Codex 用 AGY 讨论需求，Neon 主谈，Claude 点名加入，确认后交给 Codex。",
+  "author": { "name": "Local Tools" },
+  "keywords": ["agy", "antigravity", "neon", "开议题"],
+  "extensions": {
+    "com.openai": {
+      "hooks": "./hooks/hooks.json",
+      "interface": {
+        "displayName": "AntiGravity",
+        "shortDescription": "请 Neon 主谈需求，Codex 补充事实并接手实施",
+        "longDescription": "通过本机 AGY CLI 和现有订阅讨论议题。支持按需邀请 Claude Opus、调整模型与思考档位、定稿评审及两种实施交接。",
+        "developerName": "Local Tools",
+        "category": "Productivity",
+        "capabilities": ["Interactive", "Read"],
+        "defaultPrompt": [
+          "启动 AntiGravity，和我讨论这个需求。",
+          "AGY，查看当前可选的模型和思考档位。",
+          "接着上次的 AGY 议题讨论。"
+        ],
+        "brandColor": "#106B68"
+      }
+    }
+  }
+}
