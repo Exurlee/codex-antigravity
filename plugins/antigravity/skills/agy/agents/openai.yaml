@@ -1,0 +1,6 @@
+interface:
+  display_name: "AntiGravity"
+  short_description: "启动 AGY 议题，由 Neon 用白话追问，Codex 把关并交接实施"
+  default_prompt: "用 $agy 开议题，先请 Neon 和我讨论，再由 Codex 补充。"
+policy:
+  allow_implicit_invocation: true
